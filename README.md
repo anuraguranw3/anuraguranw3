@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Anurag Uranw</h1>
-<h3 align="center">Full-Stack Web Developer | PERN Stack | Passionate about building scalable and beautiful web applications</h3>
+<h3 align="center">Full Stack Web Developer | Node JS | PostgreSQL | Express | React JS | JavaScript | Html | CSS | Tailwind CSS</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anurag-uranw-b07534267/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -10,7 +10,7 @@
 ---
 
 ## 🚀 About Me
-I am a **Full-Stack Developer** with hands-on experience in both **front-end** and **back-end** technologies. I am passionate about building scalable applications and continuously learning new technologies.
+I am a **Full-Stack Developer** with hands-on experience in both **front-end** and **back-end** technologies. I translate requirements into functional, user-friendly solutions, managing projects from conception to deployment. Committed to delivering high-quality web experiences.
 
 - 🧑‍💻 Currently working with **React.js**, **Node.js**, **Express.js**, and **PostgreSQL** to build dynamic full-stack applications.
 - 🎨 Love creating beautiful UIs with **React**, **Tailwind CSS**, and **CSS3**.
