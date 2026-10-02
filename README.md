@@ -23,21 +23,20 @@ I am a **Full-Stack Developer** with hands-on experience in both **front-end** a
 
 ### **Languages:**
 - JavaScript (ES6+)
-- C
-- C++
+- TypeScript
+- C/C++
 
 ### **Frontend Development:**
 - HTML5
 - CSS3
 - Tailwind CSS
 - React.js
-- EJS (for server-side templating)
 
 ### **Backend Development:**
 - **Node.js**
 - **Express.js**
 - **PostgreSQL**, **SQL**
-- **Prisma**, **pg** (for database management)
+- **Prisma** (for database management)
 - **RESTful APIs**
 
 ### **Tools & Technologies:**
