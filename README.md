@@ -44,7 +44,6 @@ I am a **Full-Stack Developer** with hands-on experience in both **front-end** a
 - **Package Manager**: npm
 - **Code Editor**: Visual Studio Code (VS Code)
 - **Deployment**: Netlify, Render, Aiven
-- **Authentication**: Passport.js, Bcrypt.js
 - **Media Handling**: Cloudinary
 - **API Testing**: Postman
 - **Database Management**: pgAdmin
